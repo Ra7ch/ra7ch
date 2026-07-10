@@ -1,121 +1,87 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="title description">
-  <title id="title">Rachid Ait Moussa — software engineer profile terminal</title>
-  <desc id="description">A dark terminal-inspired profile card showing Rachid's focus, technology stack, and selected engineering results.</desc>
-
-  <defs>
-    <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0d1117"/>
-      <stop offset="0.55" stop-color="#111827"/>
-      <stop offset="1" stop-color="#0a0f1a"/>
-    </linearGradient>
-    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#58a6ff"/>
-      <stop offset="0.48" stop-color="#1677ff"/>
-      <stop offset="1" stop-color="#0049bf"/>
-    </linearGradient>
-    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="0.48" stop-color="#d6deea"/>
-      <stop offset="1" stop-color="#7d899b"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="35%" cy="42%" r="65%">
-      <stop offset="0" stop-color="#1677ff" stop-opacity="0.2"/>
-      <stop offset="1" stop-color="#1677ff" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="soft-glow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <clipPath id="terminal-clip">
-      <rect x="16" y="16" width="1168" height="568" rx="22"/>
-    </clipPath>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback, Consolas, 'Liberation Mono', monospace" width="985" height="530" viewBox="0 0 985 530" font-size="16" role="img" aria-labelledby="title description">
+  <title id="title">Rachid Ait Moussa terminal profile with ASCII portrait</title>
+  <desc id="description">Rachid's portrait rendered with character symbols beside a terminal-style engineering profile.</desc>
 
   <style>
-    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
-    .label { fill: #7d899b; }
-    .value { fill: #c9d1d9; }
-    .accent { fill: #58a6ff; }
-    .success { fill: #56d364; }
-    .line { stroke: #263244; stroke-width: 1; }
+    @font-face {
+      src: local("Consolas"), local("Consolas Bold");
+      font-family: "ConsolasFallback";
+      font-display: swap;
+      -webkit-size-adjust: 109%;
+      size-adjust: 109%;
+    }
+    .key { fill: #ffa657; }
+    .value { fill: #a5d6ff; }
+    .blue { fill: #58a6ff; }
+    .green { fill: #3fb950; }
+    .cc { fill: #616e7f; }
+    text, tspan { white-space: pre; }
   </style>
 
-  <rect width="1200" height="600" rx="28" fill="#05080e"/>
-  <rect x="16" y="16" width="1168" height="568" rx="22" fill="url(#surface)" stroke="#263244" stroke-width="2"/>
-  <g clip-path="url(#terminal-clip)">
-    <ellipse cx="310" cy="282" rx="310" ry="280" fill="url(#glow)"/>
-    <rect x="16" y="366" width="1168" height="1" fill="#58a6ff" opacity="0.025"/>
-  </g>
+  <rect width="985" height="530" fill="#161b22" rx="15"/>
 
-  <!-- terminal chrome -->
-  <circle cx="48" cy="48" r="7" fill="#ff5f56"/>
-  <circle cx="72" cy="48" r="7" fill="#ffbd2e"/>
-  <circle cx="96" cy="48" r="7" fill="#27c93f"/>
-  <text x="600" y="54" text-anchor="middle" class="mono" fill="#7d899b" font-size="15">ra7ch@github: ~/profile</text>
-  <line x1="16" y1="78" x2="1184" y2="78" class="line"/>
+  <!-- ASCII portrait generated from Rachid's supplied photograph -->
+  <text x="15" y="30" fill="#c9d1d9" class="ascii">
+    <tspan x="15" y="30">;;;:::,,,,,.......................,,:;:,</tspan>
+    <tspan x="15" y="50">:::::,,,,.........................,:;;,:</tspan>
+    <tspan x="15" y="70">::::,,,,,. ... ...:r;,;;.....,...,,;;,:;</tspan>
+    <tspan x="15" y="90">;;::::,,,,......rAAr,  rs;..,,,..,:;::i;</tspan>
+    <tspan x="15" y="110">;;;;;::,,,,,,,.A2si:.  .;Ar.,,,,,:;;:i;;</tspan>
+    <tspan x="15" y="130">;;::;::::,,,,.s3sr;;,...:i2i,,,,:;;;ii;i</tspan>
+    <tspan x="15" y="150">;;;:::::::,,,,h5AXrii;;irX2A,,,:;;;ii;;r</tspan>
+    <tspan x="15" y="170">i;ii;;;;::::,:G2rr;::;::is52:::;;iiri;rs</tspan>
+    <tspan x="15" y="190">iiiiii;;;;;;:;G5h3X;::::iX22:;;;irrr;rss</tspan>
+    <tspan x="15" y="210">rrrrrrrriiiiiAG9B9BMAA59BBB2;irrsssrsXXX</tspan>
+    <tspan x="15" y="230">::::::::::,,;MhSB&amp;&amp;9X5B@&amp;&amp;B2;;irrirrsrss</tspan>
+    <tspan x="15" y="250">;::::::,,,,,,MhAhHH3.:S#SG3s.,,,,,,,,,,,</tspan>
+    <tspan x="15" y="270">iiiiiiiiiiii;5Hssrri..AssrhX;rrsssXXXXss</tspan>
+    <tspan x="15" y="290">           .,S9srr22:i5XrXSA:,.  .......</tspan>
+    <tspan x="15" y="310">           h&amp;@@5Xs29#9hXA3&amp;&amp;B9B;        </tspan>
+    <tspan x="15" y="330">          .&amp;@@@9SB#9B#SB9B@@@&amp;@S        </tspan>
+    <tspan x="15" y="350">      ...s9@@@@@B#S#SS99&amp;@@@@@@&amp;       .</tspan>
+    <tspan x="15" y="370">     i&amp;&amp;&amp;@@@@@@@@&amp;GS#SS@@@@@@@@@@i..  ..</tspan>
+    <tspan x="15" y="390">  . r@@@@@@@@@@@S@&amp;SS9@@@@@@@@@@@@@@9,..</tspan>
+    <tspan x="15" y="410"> . ;@@@@@@@@@@@@#G&amp;&amp;&amp;&amp;B@@@@@@@@@@@@@@&amp;..</tspan>
+    <tspan x="15" y="430">...&amp;@@@@@@@@@@@@B#HSSG@@@@@@@@@@@@@@@@G.</tspan>
+    <tspan x="15" y="450">. H@@@@@@@@@@@@@9GS#G&amp;@@@@@@@@@@@@@@@@@G</tspan>
+    <tspan x="15" y="470"> h@@@@@@@@@@@@@@@##H9@@@@@@@@@@@@@@@@@@@</tspan>
+    <tspan x="15" y="490">&amp;@@@@@@@@@@@@@@@@@@&amp;@@@@@@@@@@@@@@@@@@@@</tspan>
+    <tspan x="15" y="510">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+  </text>
 
-  <!-- left brand panel -->
-  <g>
-    <circle cx="247" cy="248" r="154" fill="#1677ff" opacity="0.1" filter="url(#soft-glow)"/>
-    <circle cx="247" cy="248" r="142" fill="#080d16" stroke="#263244" stroke-width="2"/>
-    <circle cx="247" cy="248" r="126" fill="none" stroke="#1677ff" stroke-width="1" stroke-dasharray="5 9" opacity="0.55"/>
-    <text x="220" y="285" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="146" font-weight="800" fill="#e6edf3">R</text>
-    <text x="280" y="285" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="146" font-weight="800" fill="#1677ff">A</text>
-    <text x="247" y="331" text-anchor="middle" class="mono" fill="#58a6ff" font-size="17">&lt;/ENGINEER&gt;</text>
-  </g>
+  <!-- Terminal profile -->
+  <g transform="translate(20 0)">
+  <text x="390" y="30" fill="#c9d1d9" font-size="15">
+    <tspan x="390" y="30">rachid@ra7ch</tspan><tspan class="cc"> -————————————————————————————————————-</tspan>
 
-  <g class="mono">
-    <text x="247" y="438" text-anchor="middle" fill="#f0f6fc" font-size="24" font-weight="700">RACHID AIT MOUSSA</text>
-    <text x="247" y="469" text-anchor="middle" class="accent" font-size="15">SOFTWARE  ·  AI  ·  SYSTEMS</text>
-    <line x1="106" y1="493" x2="388" y2="493" class="line"/>
-    <text x="247" y="522" text-anchor="middle" class="label" font-size="14">building solutions. creating impact.</text>
-  </g>
+    <tspan x="390" y="50" class="cc">. </tspan><tspan class="key">Role</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="value">Software / AI Engineer</tspan>
+    <tspan x="390" y="70" class="cc">. </tspan><tspan class="key">Focus</tspan>:<tspan class="cc"> ........ </tspan><tspan class="value">AI Systems, Backends, Secure Infra</tspan>
+    <tspan x="390" y="90" class="cc">. </tspan><tspan class="key">Base</tspan>:<tspan class="cc"> ....................... </tspan><tspan class="value">Morocco / Remote</tspan>
+    <tspan x="390" y="110" class="cc">. </tspan><tspan class="key">School</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="value">1337 / UM6P</tspan>
+    <tspan x="390" y="130" class="cc">. </tspan>
 
-  <line x1="478" y1="108" x2="478" y2="548" class="line"/>
+    <tspan x="390" y="150" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Programming</tspan>:<tspan class="cc"> ... </tspan><tspan class="value">Python, TypeScript, C, C++</tspan>
+    <tspan x="390" y="170" class="cc">. </tspan><tspan class="key">Stack</tspan>.<tspan class="key">Backend</tspan>:<tspan class="cc"> .......... </tspan><tspan class="value">FastAPI, Django, NestJS</tspan>
+    <tspan x="390" y="190" class="cc">. </tspan><tspan class="key">Stack</tspan>.<tspan class="key">Frontend</tspan>:<tspan class="cc"> ........ </tspan><tspan class="value">React, Next.js, Tailwind</tspan>
+    <tspan x="390" y="210" class="cc">. </tspan><tspan class="key">Stack</tspan>.<tspan class="key">Data</tspan>:<tspan class="cc"> ......... </tspan><tspan class="value">PostgreSQL, MongoDB, Redis</tspan>
+    <tspan x="390" y="230" class="cc">. </tspan><tspan class="key">Stack</tspan>.<tspan class="key">AI</tspan>:<tspan class="cc"> .... </tspan><tspan class="value">LangChain, ChromaDB, FAISS, RAGFlow</tspan>
+    <tspan x="390" y="250" class="cc">. </tspan><tspan class="key">Stack</tspan>.<tspan class="key">Infra</tspan>:<tspan class="cc"> ......... </tspan><tspan class="value">Docker, Nginx, K3s, Argo CD</tspan>
+    <tspan x="390" y="270" class="cc">. </tspan>
 
-  <!-- right terminal profile -->
-  <g class="mono" font-size="17">
-    <text x="520" y="126" fill="#f0f6fc" font-size="20" font-weight="700">rachid@engineering</text>
-    <text x="726" y="126" class="label">────────────────────────</text>
+    <tspan x="390" y="290">- Impact</tspan><tspan class="cc"> -————————————————————————————————————-</tspan>
+    <tspan x="390" y="310" class="cc">. </tspan><tspan class="key">Production</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">500+ organizations served</tspan>
+    <tspan x="390" y="330" class="cc">. </tspan><tspan class="key">Retrieval</tspan>:<tspan class="cc"> .......... </tspan><tspan class="value">90% enterprise RAG precision</tspan>
+    <tspan x="390" y="350" class="cc">. </tspan><tspan class="key">Search</tspan>:<tspan class="cc"> ................. </tspan><tspan class="value">80% less search time</tspan>
+    <tspan x="390" y="370" class="cc">. </tspan><tspan class="key">CodinGame</tspan>:<tspan class="cc"> ......... </tspan><tspan class="green">#37 worldwide</tspan><tspan class="value"> · Spring 2025</tspan>
+    <tspan x="390" y="390" class="cc">. </tspan>
 
-    <text x="520" y="164" class="label">role</text>
-    <text x="650" y="164" class="accent">Software Engineer</text>
-
-    <text x="520" y="194" class="label">focus</text>
-    <text x="650" y="194" class="value">AI products · backends · secure systems</text>
-
-    <text x="520" y="224" class="label">base</text>
-    <text x="650" y="224" class="value">Morocco  ⇄  remote</text>
-
-    <text x="520" y="254" class="label">education</text>
-    <text x="650" y="254" class="value">Computer Science @ 1337 / UM6P</text>
-
-    <text x="520" y="284" class="label">languages</text>
-    <text x="650" y="284" class="value">Python · TypeScript · C · C++</text>
-
-    <text x="520" y="314" class="label">stack</text>
-    <text x="650" y="314" class="value">FastAPI · Django · Next.js · Docker</text>
-  </g>
-
-  <g class="mono">
-    <text x="520" y="368" fill="#f0f6fc" font-size="18" font-weight="700">proof_of_work</text>
-    <text x="665" y="368" class="label" font-size="17">──────────────────────────</text>
-
-    <rect x="518" y="390" width="626" height="45" rx="8" fill="#111b2a" stroke="#263244"/>
-    <text x="536" y="419" class="success" font-size="15">[01]</text>
-    <text x="584" y="419" class="value" font-size="15">500+ organizations served by production SaaS</text>
-
-    <rect x="518" y="445" width="626" height="45" rx="8" fill="#111b2a" stroke="#263244"/>
-    <text x="536" y="474" class="success" font-size="15">[02]</text>
-    <text x="584" y="474" class="value" font-size="15">#37 globally — CodinGame Spring Challenge 2025</text>
-
-    <rect x="518" y="500" width="626" height="45" rx="8" fill="#111b2a" stroke="#263244"/>
-    <text x="536" y="529" class="success" font-size="15">[03]</text>
-    <text x="584" y="529" class="value" font-size="15">90% retrieval precision on enterprise hybrid RAG</text>
-  </g>
-
-  <g class="mono" font-size="14">
-    <text x="520" y="570" class="success">● available for meaningful remote work</text>
-    <rect x="900" y="557" width="10" height="17" rx="1" fill="#58a6ff"/>
+    <tspan x="390" y="410">- Contact</tspan><tspan class="cc"> -———————————————————————————————————-</tspan>
+    <tspan x="390" y="430" class="cc">. </tspan><tspan class="key">Email</tspan>:<tspan class="cc"> ......... </tspan><tspan class="value">rachidaitmoussa1999@gmail.com</tspan>
+    <tspan x="390" y="450" class="cc">. </tspan><tspan class="key">GitHub</tspan>:<tspan class="cc"> ................... </tspan><tspan class="value">github.com/Ra7ch</tspan>
+    <tspan x="390" y="470" class="cc">. </tspan><tspan class="key">Status</tspan>:<tspan class="cc"> ....... </tspan><tspan class="green">Open to meaningful remote work</tspan>
+    <tspan x="390" y="490" class="cc">. </tspan><tspan class="key">Motto</tspan>:<tspan class="cc"> ... </tspan><tspan class="value">Building solutions. Creating impact.</tspan>
+    <tspan x="390" y="510" class="blue">ra7ch@github:~$</tspan><tspan fill="#c9d1d9"> build --impact </tspan><tspan class="green">█</tspan>
+  </text>
   </g>
 </svg>
